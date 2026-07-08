@@ -1,4 +1,4 @@
-"""\nMacroRecorder v16.0.3.0 - Sends input to a target window by name,\nworks even when MacroRecorder itself is in the foreground.\n"""
+"""\nMacroRecorder v18.0.1 - Sends input to a target window by name,\nworks even when MacroRecorder itself is in the foreground.\n"""
 
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
@@ -585,7 +585,7 @@ class App(tk.Tk):
                  font=("Segoe UI", 8)).pack()
 
         tk.Frame(sb, bg=PANEL_BG).pack(expand=True, fill=tk.Y)
-        tk.Label(sb, text="v16.0.3", bg=PANEL_BG, fg=MUTED, font=("Segoe UI", 8)).pack(pady=8)
+        tk.Label(sb, text="v18.0.1", bg=PANEL_BG, fg=MUTED, font=("Segoe UI", 8)).pack(pady=8)
 
     def _toggle_aot(self):
         self._always_on_top = not self._always_on_top
